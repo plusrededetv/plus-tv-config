@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "defaultTheme": "default",
+  "renewal": {
+    "title": "Renovação Plus TV",
+    "pixKey": "81986811532",
+    "qrCodeUrl": "",
+    "whatsapp": "81986410440",
+    "messages": {
+      "3": {
+        "badge": "VENCE EM 3 DIAS",
+        "title": "Seu login vence em 3 dias",
+        "message": "Faltam 3 dias para o seu acesso encerrar. Renove via Pix para não perder sua grade.",
+        "blocking": false
+      },
+      "2": {
+        "badge": "VENCE EM 2 DIAS",
+        "title": "Seu login vence em 2 dias",
+        "message": "Faltam 2 dias para o seu login expirar. Garanta sua renovação agora e evite interrupções.",
+        "blocking": false
+      },
+      "1": {
+        "badge": "VENCE EM 1 DIA",
+        "title": "Seu login vence em 1 dia",
+        "message": "Último dia antes do vencimento. Renove via Pix hoje para manter o sinal ativo.",
+        "blocking": false
+      },
+      "0": {
+        "badge": "VENCE HOJE",
+        "title": "Seu login vence hoje",
+        "message": "Seu acesso vence hoje. Faça a renovação via Pix para continuar assistindo sem bloqueio.",
+        "blocking": true
+      },
+      "expired": {
+        "badge": "LOGIN VENCIDO",
+        "title": "Seu login está vencido",
+        "message": "O servidor informou que seu login expirou. Renove via Pix para liberar a TV novamente.",
+        "blocking": true
+      }
+    }
+  },
+  "themes": {
+    "default": {
+      "name": "Plus TV Padrão",
+      "badge": "OFICIAL",
+      "vars": {
+        "--bg": "#0b0f17",
+        "--card": "#141c2b",
+        "--accent": "#00d65d",
+        "--text": "#ffffff"
+      },
+      "splashLines": [
+        "Sinal limpo, tela pronta.",
+        "Carregando seus canais e filmes..."
+      ]
+    },
+    "stranger": {
+      "name": "Stranger Things",
+      "badge": "HAWKINS · 1986",
+      "vars": {
+        "--bg": "#08060c",
+        "--card": "#130d19",
+        "--accent": "#e50914",
+        "--text": "#f5f5f5"
+      },
+      "splashLines": [
+        "As luzes piscaram em Hawkins.",
+        "Abrindo o portal para sua maratona..."
+      ]
+    },
+    "breaking": {
+      "name": "Breaking Bad",
+      "badge": "99.1% · HD",
+      "vars": {
+        "--bg": "#07100e",
+        "--card": "#0e1f1b",
+        "--accent": "#f2c94c",
+        "--text": "#f5f5f5"
+      },
+      "splashLines": [
+        "Fórmula calibrada em 99,1%.",
+        "Hora de ligar o sinal."
+      ]
+    },
+    "harry": {
+      "name": "Harry Potter",
+      "badge": "HOGWARTS",
+      "vars": {
+        "--bg": "#0c0914",
+        "--card": "#1a1429",
+        "--accent": "#d4af37",
+        "--text": "#f7f4eb"
+      },
+      "splashLines": [
+        "Passagem liberada na Plataforma 9¾.",
+        "Preparando o salão principal..."
+      ]
+    },
+    "friends": {
+      "name": "Friends",
+      "badge": "CENTRAL PERK",
+      "vars": {
+        "--bg": "#111018",
+        "--card": "#1d1b29",
+        "--accent": "#ff5a5f",
+        "--text": "#ffffff"
+      },
+      "splashLines": [
+        "O sofá do Central Perk já está pronto.",
+        "Puxando os episódios em destaque..."
+      ]
+    },
+    "jogos-vorazes": {
+      "name": "Jogos Vorazes",
+      "badge": "DISTRITO 12",
+      "vars": {
+        "--bg": "#120d08",
+        "--card": "#21180f",
+        "--accent": "#e09f3e",
+        "--text": "#f8f5ef"
+      },
+      "splashLines": [
+        "Que a sorte esteja sempre a seu favor.",
+        "Entrando na arena da transmissão..."
+      ]
+    }
+  }
+}
